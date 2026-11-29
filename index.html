@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Fieldwork — The everyday edit</title>
+  <meta name="description" content="A complete, frontend-only ecommerce and GA4 learning demo.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- GTM HEAD START -->
+  <!-- The data layer must exist before GTM loads. In GTM, configure the Google tag
+       with your G-XXXXXXXXXX measurement ID and GA4 event tags; do not add gtag.js here.
+       To enable GTM, uncomment the following container snippet and replace
+       GTM-XXXXXXXX with your own container ID. Paste any GTM-provided head code here. -->
+  <script>window.dataLayer = window.dataLayer || [];</script>
+  <!--
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXXX');</script>
+  -->
+  <!-- GTM HEAD END -->
+</head>
+<body>
+  <!-- GTM BODY START -->
+  <!-- Uncomment and replace GTM-XXXXXXXX with the same container ID, or paste
+       the noscript iframe supplied by GTM here. It cannot track JavaScript events. -->
+  <!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXXX"
+       height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
+  <!-- GTM BODY END -->
+  <div class="announcement">A little more considered. A lot more everyday. <a href="#/products">Explore the collection <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#/" aria-label="Fieldwork home">fieldwork<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#/products">Shop all</a>
+        <a href="#/products?category=Living">Living</a>
+        <a href="#/products?category=Carry">Carry</a>
+        <a href="#/dashboard">Demo dashboard</a>
+      </nav>
+      <a class="cart-link" href="#/cart" aria-label="Shopping bag">Bag <span id="cart-count">0</span></a>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"><div class="loading">Getting things ready…</div></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><a class="brand footer-brand" href="#/">fieldwork<span>.</span></a><p>Thoughtful things for the everyday.<br>A storefront made for learning.</p></div>
+      <div><strong>Explore</strong><a href="#/products">Shop all</a><a href="#/cart">Your bag</a><a href="#/dashboard">Demo dashboard</a></div>
+      <div><strong>Good to know</strong><p>Demo store only. No real orders or payments.</p><a href="README.md">Setup &amp; tracking guide ↗</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Fieldwork Demo</span><span>Made for curious minds &amp; better data.</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
